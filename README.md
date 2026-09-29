@@ -10,7 +10,10 @@
 
 CookieCheckup is an open-source browser cookie simulator that helps developers understand whether a `Set-Cookie` configuration will be accepted, how it will be stored, when it will be sent, and whether JavaScript can access it.
 
-![CookieCheckup screenshot](docs/screenshot.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/screenshot-dark.png">
+  <img alt="CookieCheckup screenshot" src="docs/screenshot.png">
+</picture>
 
 ## What it does
 
