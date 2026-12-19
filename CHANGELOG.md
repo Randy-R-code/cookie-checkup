@@ -5,6 +5,12 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.1.5] - 2026-12-19
+
+### Security
+
+- Upgraded Next.js from 16.5.1 to 16.5.2, a security release fixing high and moderate severity advisories (Server Action redirects, denial of service, cross-site scripting).
+
 ## [0.1.4] - 2026-12-13
 
 ### Security
@@ -42,6 +48,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - A visual identity built on the Lucide `Cookie` icon, a favicon, a generated Open Graph card, and Open Graph/Twitter metadata.
 - A GitHub Actions CI workflow running lint, typecheck, tests, and build on every push and pull request.
 
+[0.1.5]: https://github.com/Randy-R-code/cookie-checkup/releases/tag/v0.1.5
 [0.1.4]: https://github.com/Randy-R-code/cookie-checkup/releases/tag/v0.1.4
 [0.1.3]: https://github.com/Randy-R-code/cookie-checkup/releases/tag/v0.1.3
 [0.1.2]: https://github.com/Randy-R-code/cookie-checkup/releases/tag/v0.1.2
